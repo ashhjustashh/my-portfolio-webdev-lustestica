@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wendell Asher A. Lustestica | Portfolio</title>
+  <meta name="description" content="Portfolio of Wendell Asher A. Lustestica, an aspiring Database Administrator and BSIT student at PUP.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Applies the saved/dark theme before the page paints, so it doesn't flash -->
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+      else if (matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container bar-row">
+      <a href="#home" class="brand">Wendell Asher<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== 1. HOME ===================== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+          <p class="greeting"><span id="greeting">Hello</span>, and welcome to my portfolio website!</p>
+          <h1>Wendell Asher A. Lustestica</h1>
+          <p class="lead">Hello! I am Wendell Asher, an aspiring Database Administrator who gets a little too excited about clean tables, tidy queries, and systems that never lose your data.</p>
+          <p>I'm a Bachelor of Science in Information Technology student at the Polytechnic University of the Philippines. When I'm not untangling databases and code, I'm building Gundams or catching up on a series.</p>
+          <div class="cta">
+            <a class="btn" href="#projects">See my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero-photos">
+          <figure class="slot portrait"><img src="images/images_portrait.JPG" alt="Portrait of me"><figcaption>Portrait of Wendell Asher</figcaption></figure>
+
+          <figure class="slot"><img src="images/images_portrait-2.JPG" alt="Another photo of me"><figcaption></figcaption></figure>
+
+          <figure class="slot"><img src="images/images_portrait-3.JPG" alt="Another photo of me"><figcaption></figcaption></figure>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== 2. ABOUT ME ===================== -->
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="section-intro">The short version of where I come from, where I studied, and what I do for fun.</p>
+
+        <div class="about-grid">
+
+          <div class="panel">
+            <h3>Personal background</h3>
+            <ul class="facts">
+              <li><strong>Full name:</strong> Wendell Asher A. Lustestica</li>
+              <li><strong>Age:</strong> 21 (born November 11, 2005)</li>
+              <li><strong>Hometown:</strong> Laoag, Ilocos Norte, where I grew up</li>
+            </ul>
+            <div class="photo-row">
+              <figure class="slot"><img src="images/images_hometown.jpg" alt="Laoag, Ilocos Norte"><figcaption>Caption: Laoag, Ilocos Norte</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Goals and ambitions</h3>
+            <p>I want a comfortable work-life balance: a career I'm good at that still leaves room for my hobbies and the people I care about.</p>
+            <p>Someday, I'd also like to start a business of my own using the skills I'm building now.</p>
+          </div>
+
+          <div class="panel wide">
+            <h3>Educational background</h3>
+            <ol class="school-list">
+              <li><strong>Elementary:</strong> Plaridel Elementary School, Laoag, Ilocos Norte</li>
+              <li><strong>Junior and Senior High School:</strong> Bonifacio Javier National High School, Mandaluyong City</li>
+              <li><strong>College:</strong> Bachelor of Science in Information Technology, Polytechnic University of the Philippines, my sintang paaralan</li>
+            </ol>
+            <div class="photo-row">
+              <figure class="slot"><img src="images/school-elementary.jpg" alt="Plaridel Elementary School"><figcaption>Plaridel Elementary School</figcaption></figure>
+
+              <figure class="slot"><img src="images/school-highschool.jpg" alt="Bonifacio Javier National High School"><figcaption>Bonifacio Javier National High School</figcaption></figure>
+
+              <figure class="slot"><img src="images/school-college.jpg" alt="Polytechnic University of the Philippines"><figcaption>Polytechnic University of the Philippines</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="panel wide">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Building Gundams</li>
+              <li>Gaming</li>
+              <li>Watching movies and series</li>
+              <li>Photography</li>
+            </ul>
+            <div class="photo-row">
+              <figure class="slot"><img src="images/hobby-gundam.jpg" alt="A Gundam model I built"><figcaption>HG Gundam MK-II</figcaption></figure>
+
+              <figure class="slot"><img src="images/hobby-gaming.jpg" alt="Me gaming"><figcaption>Valorant, my favorite game</figcaption></figure>
+
+              <figure class="slot"><img src="images/hobby-movies.jpg" alt="Watching movies and series"><figcaption>Lanterns, my favorite show<figcaption></figcaption></figure>
+
+              <figure class="slot"><img src="images/hobby-photography.jpg" alt="Something I sewed"><figcaption>Landscape Photo (Blue Hour)</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="panel wide">
+            <h3>Interests</h3>
+            <ul>
+              <li>Fashion</li>
+              <li>Music</li>
+              <li>Technology</li>
+            </ul>
+            <div class="photo-row">
+              <figure class="slot"><img src="images/interest-fashion.jpg" alt="Fashion"><figcaption>My Favorite Outfit</figcaption></figure>
+
+              <figure class="slot"><img src="images/interest-music.jpg" alt="Music"><figcaption>My Favorite Artist/Producer</figcaption></figure>
+
+              <figure class="slot"><img src="images/interest-tech.jpg" alt="Technology"><figcaption>Reviewing for a Hands-On Exam</figcaption></figure>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. SKILLS ===================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-intro">How comfortable I am with each one right now. I'm still learning, so these numbers will keep moving up.</p>
+
+        <div class="skills-grid">
+
+          <div class="panel">
+            <h3>Skill levels</h3>
+            <ul class="bars">
+              <li><div class="bar-top"><span>HTML</span><span>75%</span></div><div class="bar" role="progressbar" aria-label="HTML" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><span style="--w: 75%"></span></div></li>
+              <li><div class="bar-top"><span>CSS</span><span>60%</span></div><div class="bar" role="progressbar" aria-label="CSS" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><span style="--w: 60%"></span></div></li>
+              <li><div class="bar-top"><span>JavaScript</span><span>50%</span></div><div class="bar" role="progressbar" aria-label="JavaScript" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"><span style="--w: 50%"></span></div></li>
+              <li><div class="bar-top"><span>Figma Designing</span><span>45%</span></div><div class="bar" role="progressbar" aria-label="Figma Designing" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"><span style="--w: 45%"></span></div></li>
+              <li><div class="bar-top"><span>Database Administration</span><span>40%</span></div><div class="bar" role="progressbar" aria-label="Database Administration" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"><span style="--w: 40%"></span></div></li>
+              <li><div class="bar-top"><span>Java Object-Oriented Programming</span><span>75%</span></div><div class="bar" role="progressbar" aria-label="Java Object-Oriented Programming" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><span style="--w: 75%"></span></div></li>
+              <li><div class="bar-top"><span>C Language</span><span>75%</span></div><div class="bar" role="progressbar" aria-label="C Language" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><span style="--w: 75%"></span></div></li>
+              <li><div class="bar-top"><span>COBOL</span><span>50%</span></div><div class="bar" role="progressbar" aria-label="COBOL" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"><span style="--w: 50%"></span></div></li>
+              <li><div class="bar-top"><span>Python</span><span>50%</span></div><div class="bar" role="progressbar" aria-label="Python" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"><span style="--w: 50%"></span></div></li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <div class="table-wrap">
+              <table>
+                <caption>Skills by area</caption>
+                <thead>
+                  <tr><th>Area</th><th>Skills</th><th>Level</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Web development</td><td>HTML, CSS, JavaScript</td><td>50% to 75%</td></tr>
+                  <tr><td>Programming</td><td>Java OOP, C, COBOL, Python</td><td>50% to 75%</td></tr>
+                  <tr><td>Design</td><td>Figma</td><td>45%</td></tr>
+                  <tr><td>Databases</td><td>Database Administration</td><td>40%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PROJECTS / GALLERY ===================== -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Projects and Gallery</h2>
+        <p class="section-intro">Some of my school activities, sample programs, and certificates.</p>
+
+        <h3>School activities and sample programs</h3>
+        <div class="gallery">
+          <figure class="slot"><img src="images/project-1.jpg" alt="Screenshot of project 1"><figcaption>Regismeow, an event registration project created for an activity in INTE 301 Systems Integration and Architecture</figcaption></figure>
+
+          <figure class="slot"><img src="images/project-2.jpg" alt="Screenshot of project 2"><figcaption>Student Records Management System project for COMP 016: Web Development</figcaption></figure>
+
+          <figure class="slot"><img src="images/project-3.jpg" alt="Screenshot of project 3"><figcaption>Caption Placeholder</figcaption></figure>
+
+          <figure class="slot"><img src="images/project-4.jpg" alt="Screenshot of project 4"><figcaption>Caption Placeholder</figcaption></figure>
+        </div>
+
+        <h3 style="margin-top: 48px;">Certificates</h3>
+        <div class="gallery">
+          <figure class="slot"><img src="images/cert-1.jpg" alt="Certificate 1"><figcaption>Workato Foudations Level 1 from Workato</figcaption></figure>
+
+          <figure class="slot"><img src="images/cert-2.jpg" alt="Certificate 2"><figcaption>Workato Foudations Level 2 from Workato</figcaption></figure>
+
+          <figure class="slot"><img src="images/cert-3.jpg" alt="Certificate 3"><figcaption>Introduction to Agentic AI from Cognitive Class</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. CONTACT ===================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p class="section-intro">Have a question or want to work together? Send me a message.</p>
+
+        <div class="contact-grid">
+          <div class="panel">
+            <form id="contact-form" novalidate>
+              <div class="field">
+                <label for="fullname">Name</label>
+                <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+              <p id="form-error" class="error" role="alert"></p>
+              <button type="submit" class="btn">Send message</button>
+            </form>
+          </div>
+
+          <div class="panel">
+            <h3>Find me online</h3>
+            <p>You can also reach me on <a href="https://www.linkedin.com/in/wendell-asher-lustestica" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Wendell Asher A. Lustestica. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
